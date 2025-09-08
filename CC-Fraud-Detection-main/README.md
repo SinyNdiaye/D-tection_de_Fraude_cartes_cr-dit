@@ -12,7 +12,7 @@ Le jeu de données utilisé pour ce projet est disponible ici : https://www.kagg
 
 Si vous exécutez ce projet en local, suivez ces étapes :
 1. Clonez le dépôt :
-   git clone https://github.com/x0samnan/CC-Fraud-Detection.git
+   git clone https://github.com/SinyNdiaye/D-tection_de_Fraude_cartes_cr-dit.git
 
 2. Installez les dépendances :
    pip install -r requirements.txt
