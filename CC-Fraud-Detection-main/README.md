@@ -1,38 +1,30 @@
-# Credit Card Fraud Detection
+# Détection de fraude par carte bancaire
 
-This project aims to detect fraudulent credit card transactions using logistic regression.
+Ce projet a pour objectif de détecter les transactions frauduleuses par carte bancaire en utilisant la régression logistique.
 
-## Workflow
-Credit Card Data -> Data pre processing -> Data analysis -> Train-test split -> Logistic regression model -> Evaluation
-  
-## Dataset
-The dataset used for this project can be found [here](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud/code).
+## Flux de travail
+Données de cartes bancaires -> Prétraitement des données -> Analyse des données -> Séparation en ensembles d’entraînement et de test -> Modèle de régression logistique -> Évaluation
 
-## Usage
+## Jeu de données
+Le jeu de données utilisé pour ce projet est disponible ici : https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud/code
 
-If you are running this project locally, follow these steps:
-1. Clone the repository:
-   ```bash
+## Utilisation
+
+Si vous exécutez ce projet en local, suivez ces étapes :
+1. Clonez le dépôt :
    git clone https://github.com/x0samnan/CC-Fraud-Detection.git
-   ```
-2. Installing the requirements
-   ```bash
-    pip install -r requirements.txt
-   ```
 
+2. Installez les dépendances :
+   pip install -r requirements.txt
 
+---
 
+Si vous exécutez ce projet sur votre machine locale :  
+1.a) Clonez le dépôt et téléchargez le jeu de données dans votre répertoire de travail.  
+ou bien  
+1.b) Importez le jeu de données en utilisant le module pip kaggle et un jeton API pour le dataset.  
 
+2) Assurez-vous que Python et pip sont installés.  
 
-If you are running this on your machine locally,
-<br /> 
-1.a) Clone the repo and download the dataset to your working directory.
-<br />
-<b>or, </b> 
-<br />
-1.b) Import using kaggle pip module and API token for dataset.
-<br />
-2) Make sure python and pip is installed.
-<br />
-3) Install the dependencies using `pip install -r requirements.txt`.
-
+3) Installez les dépendances avec la commande :
+   pip install -r requirements.txt
